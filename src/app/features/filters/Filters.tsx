@@ -50,8 +50,8 @@ export const Filters = ({ query, basePath = "/" }: FiltersProps) => {
     <div className="w-full max-w-sm">
       <Input
         type="search"
-        aria-label="Search characters by name"
-        placeholder="Search characters by name"
+        aria-label="Search characters by name, species, origin or status"
+        placeholder="Search characters by name, species, origin or status"
         autoComplete="off"
         value={value}
         onChange={(event) => setValue(event.target.value)}
