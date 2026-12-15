@@ -5,7 +5,9 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   images: {
-    unoptimized: true,
+    minimumCacheTTL: 2678400, // 31 days
+    deviceSizes: [384],
+    imageSizes: [256],
     remotePatterns: [
       {
         protocol: "https",
