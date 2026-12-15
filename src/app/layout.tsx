@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   icons: {
     icon: { url: "/favicon.jpg", type: "image/jpeg" },
   },
+  robots: { index: false, follow: false },
 };
 
 const RootLayout = ({ children }: LayoutProps<"/">) => {
