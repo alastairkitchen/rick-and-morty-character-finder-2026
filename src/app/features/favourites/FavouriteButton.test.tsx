@@ -31,18 +31,18 @@ const renderButton = (favourited: boolean) =>
 describe("FavouriteButton", () => {
   beforeEach(() => mockSetFavourite.mockReset());
 
-  it("has no red background when not favourited", () => {
+  it("has no green background when not favourited", () => {
     renderButton(false);
     const button = screen.getByRole("button", {
       name: "Add Rick Sanchez to favourites",
     });
     expect(button).toHaveAttribute("aria-pressed", "false");
-    expect(button).not.toHaveClass("bg-red-500");
+    expect(button).not.toHaveClass("bg-emerald-500");
   });
 
-  it("has a red background when favourited", () => {
+  it("has a green background when favourited", () => {
     renderButton(true);
-    expect(screen.getByRole("button")).toHaveClass("bg-red-500");
+    expect(screen.getByRole("button")).toHaveClass("bg-emerald-500");
   });
 
   it("calls setFavourite with the desired state", async () => {
@@ -65,7 +65,7 @@ describe("FavouriteButton", () => {
       name: "Remove Rick Sanchez from favourites",
     });
     expect(button).toHaveAttribute("aria-pressed", "true");
-    expect(button).toHaveClass("bg-red-500");
+    expect(button).toHaveClass("bg-emerald-500");
     expect(button).toBeDisabled();
 
     await act(async () => resolve({ ok: true }));

@@ -98,10 +98,10 @@ describe("favourites selection", () => {
     );
 
     expect(screen.getByText("Rick Sanchez").closest("li")).toHaveClass(
-      "scale-[1.03]",
+      "scale-[0.95]",
     );
     expect(screen.getByText("Morty Smith").closest("li")).not.toHaveClass(
-      "scale-[1.03]",
+      "scale-[0.95]",
     );
     expect(
       screen.getByRole("button", { name: "Remove (1)" }),
